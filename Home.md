@@ -1,3 +1,5 @@
-Welcome to the HappyLighting-py wiki!
+Welcome to the HappyLighting Python & C# Wiki!
 
-Here you will find some documentation about communication used by HappyLight
+Here you will find very little documentation about communication used by HappyLight.
+
+Enjoy
